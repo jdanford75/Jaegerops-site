@@ -1,37 +1,14 @@
-# JaegerOps Portfolio Website
+# JaegerOps — Early Website Prototype
 
-A simple, clean cybersecurity portfolio website for **JaegerOps** built with plain HTML, CSS, and JavaScript.
+This repository is an **archived development prototype** built with plain HTML, CSS, and JavaScript. It is retained to document my early web development work and is not the current JaegerOps Security Consulting website.
+
+**Current website:** [jaegerops.com](https://jaegerops.com)  
+**Current cybersecurity and GRC portfolio:** [GitHub profile](https://github.com/jdanford75)
 
 ## Files
 
-- `index.html` – page structure and content sections
-- `style.css` – dark, professional styling and responsive layout
-- `script.js` – mobile menu toggle + dynamic footer year
+- `index.html` — original static page structure and content
+- `style.css` — responsive styling
+- `script.js` — mobile navigation and dynamic footer year
 
-## Included Sections
-
-- Hero
-- About
-- Projects
-- Writeups
-- Contact
-
-## Projects Highlighted
-
-- JaegerOps Website
-- Tesla Recon Project
-- Hack The Box labs
-
-## How to Use
-
-1. Open `index.html` in your browser.
-2. Edit text in `index.html` to update your profile, projects, and contact info.
-3. Adjust colors/spacing in `style.css` as needed.
-4. Extend interactions in `script.js` if you want more behavior.
-
-## Customization Tips
-
-- Replace `youremail@example.com` with your real email.
-- Update LinkedIn and GitHub URLs in the Contact section.
-- Duplicate project cards in the Projects section to add more entries.
-- Keep the same section IDs so navigation links continue to work.
+To review the prototype locally, open `index.html` in a browser. It does not represent current services, published work samples, or any deployed security platform.
